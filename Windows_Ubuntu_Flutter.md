@@ -3,11 +3,11 @@
 ## requirements
 
 - Windows_Ubuntu.md
-- Ubuntu 上で Git / curl / unzip / zip などが使えること
+- Ubuntu上でGit / curl / unzip / zipなどが使えること
 
 ## install
 
-Ubuntu を開き、以下のコマンドを実行します。
+Ubuntuを開き、以下のコマンドを実行
 
 ```bash
 mkdir -p ~/dev
@@ -17,7 +17,7 @@ git clone https://github.com/flutter/flutter.git -b stable flutter
 
 ## path settings
 
-Flutter コマンドを使えるように PATH を追加します。
+Flutterコマンドを使えるようにPATHを追加
 
 ```bash
 echo 'export PATH="$HOME/dev/flutter/bin:$PATH"' >> ~/.bashrc
@@ -26,7 +26,7 @@ source ~/.bashrc
 
 ## prerequisites
 
-Flutter の開発に必要なパッケージをインストールします。
+Flutterの開発に必要なパッケージをインストール
 
 ```bash
 sudo apt update
@@ -35,14 +35,27 @@ sudo apt install -y git curl unzip xz-utils zip libglu1-mesa clang cmake ninja-b
 
 ## verify
 
-インストール後に以下を実行して確認します。
+インストール後に以下を実行して確認
 
 ```bash
+which flutter
 flutter --version
 flutter doctor -v
 ```
 
+> 以下が表示されること
+
+```
+# which flutter
+/home/<<_username_>>/dev/flutter/bin/flutter
+# flutter --version
+Flutter <<_version_>> • channel stable • https://github.com/flutter/flutter.git
+# flutter doctor -v
+[✓] Flutter (Channel stable, <<_version_>>, on Ubuntu ...)
+[✓] Linux toolchain - develop for Linux desktop
+```
+
 ## notes
 
-- Windows 側の Flutter SDK を Ubuntu から直接呼び出すと、WSL/Ubuntu 環境では不安定になることがあるため、Ubuntu 側に Flutter SDK を別途入れる構成が推奨です。
-- `flutter doctor` で追加の依存関係エラーが出た場合は、その内容に応じて必要なパッケージを追加してください。
+- Windows側のFlutter SDKをUbuntuから直接呼び出すと、WSL/Ubuntu環境では不安定になることがあるため、Ubuntu側にFlutter SDKを別途入れる構成を推奨する
+- `flutter doctor` で追加の依存関係エラーが出た場合は、その内容に応じて必要なパッケージを追加する
