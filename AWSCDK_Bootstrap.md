@@ -81,13 +81,13 @@ CDKDeployPolicy
 [User name]に以下を入力
 
 ```
-<<_username_>>
+<<_iam_username_>>
 ```
 
 右下の[Next]を押下
 右下の[Create user]を押下
 
-[IAM] > [IAM users] > 上記で作成した[`<<_username_>>`] > [Security credentials]を押下
+[IAM] > [IAM users] > 上記で作成した[`<<_iam_username_>>`] > [Security credentials]を押下
 [Access keys] > [Create access key]を押下
 [Access key best practices & alternatives]で、[Command Line Interface (CLI)]を選択
 [I understand the above recommendation and want to proceed to create an access key.]にチェック
@@ -107,7 +107,7 @@ CDKDeployPolicy
 dev
 ```
 
-[Add users to the group - Optional]で、上記で作成した[`<<_username_>>`]をチェック
+[Add users to the group - Optional]で、上記で作成した[`<<_iam_username_>>`]をチェック
 
 [Attach permissions policies - Optional]で、以下をチェック
 

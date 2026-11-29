@@ -47,7 +47,7 @@ flutter doctor -v
 
 ```
 # which flutter
-/home/<<_username_>>/dev/flutter/bin/flutter
+/home/<<_linux_username_>>/dev/flutter/bin/flutter
 # flutter --version
 Flutter <<_version_>> • channel stable • https://github.com/flutter/flutter.git
 # flutter doctor -v

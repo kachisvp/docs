@@ -38,9 +38,9 @@ v22.22.3
 # npm --version
 12.0.1
 # which node
-/home/<<_username_>>/.nvm/versions/node/v22.22.3/bin/node
+/home/<<_linux_username_>>/.nvm/versions/node/v22.22.3/bin/node
 # which npm
-/home/<<_username_>>/.nvm/versions/node/v22.22.3/bin/npm
+/home/<<_linux_username_>>/.nvm/versions/node/v22.22.3/bin/npm
 ```
 
 ## settings

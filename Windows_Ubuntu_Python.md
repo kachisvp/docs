@@ -52,5 +52,5 @@ pip -V
 # python --version
 Python 3.13.13
 # pip --version
-pip 26.0.1 from /home/user/.pyenv/versions/3.13.13/lib/python3.13/site-packages/pip (python 3.13)
+pip 26.0.1 from /home/<<_linux_username_>>/.pyenv/versions/3.13.13/lib/python3.13/site-packages/pip (python 3.13)
 ```
