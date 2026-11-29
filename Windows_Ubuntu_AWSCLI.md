@@ -42,8 +42,8 @@ Ubuntuを開き、以下のコマンドを実行
 
 ```
 aws configure_
-AWS Access Key ID [None]: _access_key_
-AWS Secret Access Key [None]: _secret_access_key_
+AWS Access Key ID [None]: <<_access_key_>>
+AWS Secret Access Key [None]: <<_secret_access_key_>>
 Default region name [None]: ap-northeast-1
 Default output format [None]: json
 ```

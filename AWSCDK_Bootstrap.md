@@ -20,12 +20,12 @@ npx cdk bootstrap aws://$(aws sts get-caller-identity --query Account --output t
 
 ```
 2.1130.0 (build a7a40e0)
-⏳  Bootstrapping environment aws://_account_id_/ap-northeast-1...
+⏳  Bootstrapping environment aws://<<_account_id_>>/ap-northeast-1...
 Trusted accounts for deployment: (none)
 Trusted accounts for lookup: (none)
 Using default execution policy of 'arn:aws:iam::aws:policy/AdministratorAccess'. Pass '--cloudformation-execution-policies' to customize.
 CDKToolkit: creating CloudFormation changeset...
-✅  Environment aws://_account_id_/ap-northeast-1 bootstrapped.
+✅  Environment aws://<<_account_id_>>/ap-northeast-1 bootstrapped.
 ```
 
 ## create Policy for CDK
@@ -81,13 +81,13 @@ CDKDeployPolicy
 [User name]に以下を入力
 
 ```
-_username_
+<<_username_>>
 ```
 
 右下の[Next]を押下
 右下の[Create user]を押下
 
-[IAM] > [IAM users] > 上記で作成した[_username_] > [Security credentials]を押下
+[IAM] > [IAM users] > 上記で作成した[`<<_username_>>`] > [Security credentials]を押下
 [Access keys] > [Create access key]を押下
 [Access key best practices & alternatives]で、[Command Line Interface (CLI)]を選択
 [I understand the above recommendation and want to proceed to create an access key.]にチェック
@@ -107,7 +107,7 @@ _username_
 dev
 ```
 
-[Add users to the group - Optional]で、上記で作成した[_username_]をチェック
+[Add users to the group - Optional]で、上記で作成した[`<<_username_>>`]をチェック
 
 [Attach permissions policies - Optional]で、以下をチェック
 

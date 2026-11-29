@@ -38,9 +38,9 @@ v22.22.3
 # npm --version
 12.0.1
 # which node
-/home/'_username_'/.nvm/versions/node/v22.22.3/bin/node
+/home/<<_username_>>/.nvm/versions/node/v22.22.3/bin/node
 # which npm
-/home/'_username_'/.nvm/versions/node/v22.22.3/bin/npm
+/home/<<_username_>>/.nvm/versions/node/v22.22.3/bin/npm
 ```
 
 ## settings
@@ -50,8 +50,8 @@ v22.22.3
 Ubuntuを開き、以下のコマンドを実行
 
 ```
-npm -g config set proxy http://'_domain_':8080
-npm -g config set https-proxy http://'_domain_':8080
+npm -g config set proxy http://<<_proxy_>>:8080
+npm -g config set https-proxy http://<<_proxy_>>:8080
 npm -g config set registry http://registry.npmjs.org/
 npm -g config set strict-ssl false
 # npm -g config delete proxy

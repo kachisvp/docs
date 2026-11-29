@@ -26,15 +26,15 @@ Ubuntuを開き、以下のコマンドを実行
 
 ```
 # user
-git config --global user.name "Namae Myoji"
-git config --global user.email "mail@example.com"
+git config --global user.name "<<_git_user_name_>>"
+git config --global user.email "<<_git_user_email_>>"
 
 # proxy
 
 ## **Proxy設定は、ProxyServer環境下でなければ設定不要**
 
-git config --global http.proxy http://_proxy_:8080
-git config --global https.proxy http://_proxy_:8080
+git config --global http.proxy http://<<_proxy_>>:8080
+git config --global https.proxy http://<<_proxy_>>:8080
 git config --global url."https://".insteadOf git://
 
 # branch settings
@@ -51,8 +51,8 @@ git config --global --list
 > 以下が表示されること
 
 ```
-user.name=Namae Myoji
-user.email=mail@example.com
+user.name=<<_git_user_name_>>
+user.email=<<_git_user_email_>>
 init.defaultbranch=main
 ```
 
@@ -61,6 +61,6 @@ init.defaultbranch=main
 Ubuntuを開き、以下のコマンドを実行
 
 ```
-git clone https://git-codecommit.ap-northeast-1.amazonaws.com/v1/repos/_repository_
-git clone codecommit::ap-northeast-1://_repository_
+git clone https://git-codecommit.ap-northeast-1.amazonaws.com/v1/repos/<<_repository_>>
+git clone codecommit::ap-northeast-1://<<_repository_>>
 ```
