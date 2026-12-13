@@ -42,28 +42,3 @@ v22.22.3
 # which npm
 /home/<<_linux_username_>>/.nvm/versions/node/v22.22.3/bin/npm
 ```
-
-## settings
-
-**Proxy設定は、ProxyServer環境下でなければ設定不要**
-
-Ubuntuを開き、以下のコマンドを実行
-
-```
-npm -g config set proxy http://<<_proxy_>>:8080
-npm -g config set https-proxy http://<<_proxy_>>:8080
-npm -g config set registry http://registry.npmjs.org/
-npm -g config set strict-ssl false
-# npm -g config delete proxy
-# npm -g config delete https-proxy
-# npm -g config delete registry
-# npm -g config delete strict-ssl
-npm -g config list
-```
-
-> 以下が表示されること
-
-```
-registry = "http://registry.npmjs.org/"
-strict-ssl = false
-```

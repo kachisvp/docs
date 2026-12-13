@@ -29,20 +29,8 @@ Ubuntuを開き、以下のコマンドを実行
 git config --global user.name "<<_git_user_name_>>"
 git config --global user.email "<<_git_user_email_>>"
 
-# proxy
-
-## **Proxy設定は、ProxyServer環境下でなければ設定不要**
-
-git config --global http.proxy http://<<_proxy_>>:8080
-git config --global https.proxy http://<<_proxy_>>:8080
-git config --global url."https://".insteadOf git://
-
 # branch settings
 git config --global init.defaultBranch main
-
-# reset settings
-# git config --global --unset http.proxy
-# git config --global --unset https.proxy
 
 # confirm settings
 git config --global --list
