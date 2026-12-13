@@ -42,8 +42,8 @@ pyenv install --list | grep -v "[a-z]"
 pyenv install 3.13.13
 pyenv versions
 pyenv global 3.13.13
-python -V
-pip -V
+python -version
+pip -version
 ```
 
 > 以下が表示されること
