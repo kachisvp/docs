@@ -72,8 +72,9 @@ Terminalを開き、以下のコマンドを実行
 touch ~/update.command
 echo 'brew update' >> ~/update.command
 echo 'brew upgrade' >> ~/update.command
-echo 'brew cleanup' >> ~/update.command
+echo 'brew list' >> ~/update.command
 echo 'brew doctor' >> ~/update.command
+echo 'brew cleanup' >> ~/update.command
 chmod +x ~/update.command
 cat ~/update.command
 ll ~/update.command
@@ -85,10 +86,11 @@ ll ~/update.command
 # cat ~/update.command
 brew update
 brew upgrade
-brew cleanup
+brew list
 brew doctor
+brew cleanup
 # ll ~/update.command
-ex) -rwxr-xr-x  1 <<_mac_username_>>  staff  50 <<_date_>> /Users/<<_mac_username_>>/update.command
+ex) -rwxr-xr-x  1 <<_mac_username_>>  staff  176 <<_date_>> /Users/<<_mac_username_>>/update.command
 ```
 
 ### ログイン時に[update.command]を実行
