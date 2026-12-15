@@ -3,6 +3,7 @@
 ## requirements
 
 - Windows_VSCode.md
+- Mac_VSCode.md
 - Windows_Claude.md
 - Mac_Claude.md
 
