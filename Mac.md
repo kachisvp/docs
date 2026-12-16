@@ -94,15 +94,16 @@ Macを新調した際にインストールするアプリの一覧と、開発�
 | 05  | VSCode_Settings.md   | VSCodeの設定、Prettier、Claude Code拡張 |
 | 06  | Mac_Claude.md        | Claudeデスクトップアプリ                |
 | 07  | Mac_ClaudeCode.md    | Claude Code（CLI）                      |
-| 08  | Mac_SpringBoot.md    | Java、SpringBoot                        |
-| 09  | Mac_Postman.md       | Postman                                 |
-| 10  | Mac_AndroidStudio.md | AndroidStudio                           |
-| 11  | Mac_Node.md          | nvm、Node.js、npm                       |
-| 12  | Mac_Python.md        | pyenv、Python                           |
-| 13  | Mac_AWSCLI.md        | AWS CLI                                 |
-| 14  | Mac_AWSCDK.md        | AWS CDK                                 |
-| 15  | Mac_Xcode.md         | Xcode、Rosetta、CocoaPods               |
-| 16  | Mac_Flutter.md       | Flutter                                 |
+| 08  | Mac_Node.md          | nvm、Node.js、npm                       |
+| 09  | Mac_Python.md        | pyenv、Python                           |
+| 10  | Mac_AWSCLI.md        | AWS CLI                                 |
+| 11  | Mac_AWSCDK.md        | AWS CDK                                 |
+| 12  | Mac_PostgreSQL.md    | PostgreSQL                              |
+| 13  | Mac_SpringBoot.md    | Java、SpringBoot                        |
+| 14  | Mac_Postman.md       | Postman                                 |
+| 15  | Mac_AndroidStudio.md | AndroidStudio                           |
+| 16  | Mac_Xcode.md         | Xcode、Rosetta、CocoaPods               |
+| 17  | Mac_Flutter.md       | Flutter                                 |
 
 ---
 

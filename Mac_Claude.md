@@ -1,6 +1,9 @@
-# Template.md
+# Mac_Claude.md
 
 ## requirements
+
+- Mac_VSCode.md
+- VSCode_Settings.md
 
 ## install
 
@@ -13,7 +16,7 @@
 installに使用した[Claude]Windowを閉じる
 [Downloads/Claude.dmg]を削除
 [Finder]の左側の[Claude]をunmount
-下側の[Docs]から[Apps]を開き、[Claude]を開く
+下側の[Dock]から[Apps]を開き、[Claude]を開く
 [Claude for Mac]が表示されたら、[Get started]を押下
 [Continue with Google]を押下してSignIn
 
@@ -24,7 +27,7 @@ installに使用した[Claude]Windowを閉じる
 
 左下の[∨]を押下
 [Settings]を押下
-[Privacy] > [Help improve Claude]をオフ
+[Privacy] > [Help improve our AI models]をオフ
 **入力した内容をモデルに再利用させないため**
 
 > [Usage]タブを押下し、現在の利用量を確認

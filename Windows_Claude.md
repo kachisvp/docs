@@ -27,7 +27,7 @@
 
 左下の[∨]を押下
 [Settings]を押下
-[Privacy] > [Help improve Claude]をオフ
+[Privacy] > [Help improve our AI models]をオフ
 **入力した内容をモデルに再利用させないため**
 
 > [Usage]タブを押下し、現在の利用量を確認
