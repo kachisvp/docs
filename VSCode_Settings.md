@@ -19,7 +19,6 @@
   "editor.formatOnSave": true,
   "editor.renderWhitespace": "all",
   "git.autofetch": true,
-  "prettier.configPath": ".prettier.json",
   "prettier.requireConfig": true,
   "window.newWindowDimensions": "inherit",
   "window.zoomLevel": -1,
