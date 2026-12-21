@@ -79,6 +79,47 @@ claude
 
 > Terminalに[Login successful]が表示されること
 
+## remote control
+
+全セッションでRemote Controlを自動的に有効にする
+設定は`~/.claude/settings.json`に保存され、CLIとVS Code拡張の両方に適用される
+
+Terminalを開き、以下のコマンドを実行
+
+```
+claude
+```
+
+`/config`を入力
+[Enable Remote Control for all sessions]を[on]に変更
+
+Terminalを開き、以下のコマンドを実行
+
+```
+cat ~/.claude/settings.json
+```
+
+> `"remoteControlAtStartup": true`が含まれていること
+
+**[on]が保存されない場合のみ**
+
+`~/.claude/settings.json`の`{ }`内に`"remoteControlAtStartup": true`を追記
+（ファイルが存在しない場合は以下の内容で作成）
+
+```json
+{
+  "remoteControlAtStartup": true
+}
+```
+
+Terminalを開き、以下のコマンドを実行
+
+```
+claude
+```
+
+> フッターに[/rc]が表示されること
+
 ## commands
 
 Terminalを開き、以下のコマンドを実行
